@@ -27,16 +27,17 @@
         <p class="muted">Written in Rust with Bevy. Every sound and every note of music is synthesized
           in code. Free and open source.</p>
         <div class="buttons">
-          <a class="button primary" href="manual.html">Read the manual</a>
+          <a class="button primary" href="#download">Download</a>
+          <a class="button" href="manual.html">Read the manual</a>
           <a class="button" href="assets.html">Browse the assets</a>
           <a class="button" href="admin.html">Run a server</a>
           <a class="button" href="https://github.com/rsantacroce/millennium">Source code</a>
         </div>
         <ul class="stats" aria-label="The game in numbers">
-          <li><strong>9</strong> zones</li>
-          <li><strong>30</strong> characters</li>
-          <li><strong>23</strong> quests</li>
-          <li><strong>75</strong> items</li>
+          <li><strong>13</strong> zones</li>
+          <li><strong>39</strong> characters</li>
+          <li><strong>32</strong> quests</li>
+          <li><strong>113</strong> items</li>
           <li><strong>7</strong> skills</li>
           <li><strong>4</strong> factions</li>
           <li><strong>8</strong> music tracks</li>
@@ -53,12 +54,12 @@
         <article class="card"><h3><span class="icon" aria-hidden="true">▦</span>A city and a region</h3>
           <p>Downtown Maple &amp; 5th, the Harbor Docks, the Galleria Mall, an abandoned factory, the
             suburbs of Maple Heights and the rooftops. Take the highway to Route 9, the town of
-            Pinecrest and Hollow Pines State Park.</p></article>
+            Pinecrest, Hollow Pines State Park, Lake Wren and the Mile 88 Truck Stop.</p></article>
         <article class="card"><h3><span class="icon" aria-hidden="true">★</span>Seven skills</h3>
           <p>Electronics, Mechanics, Cooking, Fitness, Driving, Hacking and Trading. Level up by
             doing: repair a walkman, rebuild a carburetor, flip a burger, win a fight.</p></article>
         <article class="card"><h3><span class="icon" aria-hidden="true">!</span>Quests and a tutorial</h3>
-          <p>Officer Pruitt shows you the ropes, then 23 quests: <em>56k Dreams</em>, <em>Rat
+          <p>Officer Pruitt shows you the ropes, then more, 32 quests in all: <em>56k Dreams</em>, <em>Rat
             Problem</em>, <em>Black ICE</em>, a road trip to Pinecrest and more, with a quest tracker
             and tips.</p></article>
         <article class="card"><h3><span class="icon" aria-hidden="true">$</span>A real economy</h3>
@@ -69,8 +70,8 @@
           <p>City Services, Meridian Corp, the Dockside Crew and the Zer0 Day hackers. Your
             reputation opens discounts and locked gear.</p></article>
         <article class="card"><h3><span class="icon" aria-hidden="true">⌨</span>Hacking</h3>
-          <p>Payphones, ATMs and office terminals. Memorize the access code before it disappears;
-            the better you are, the shorter the code.</p></article>
+          <p>Payphones, ATMs and office terminals. Crack the access code from the clues after each
+            guess; the better you are, the more guesses you get.</p></article>
         <article class="card"><h3><span class="icon" aria-hidden="true">◧</span>Cars and races</h3>
           <p>Fix up Old Earl's junker and it's yours. Drive the highway, race Dash through Maple
             &amp; 5th, and tune the car radio to Z-100 Hits or the pirate station.</p></article>
@@ -112,11 +113,39 @@
     </div>
   </section>
 
-  <section class="window" aria-labelledby="play-title">
-    <div class="titlebar"><h2 id="play-title">Play it</h2></div>
+  <section class="window" id="download" aria-labelledby="download-title">
+    <div class="titlebar"><h2 id="download-title">Download</h2></div>
     <div class="body">
       <div class="panel">
-        <p>Millennium is built from source. You need <a href="https://rustup.rs">Rust</a> (stable,
+        <p>Version 0.1.0. Each download has the game and the dedicated server. Nothing to install:
+          unpack it and start <code>millennium-client</code>.</p>
+        <div class="buttons">
+          <a class="button primary" href="https://github.com/rsantacroce/millennium/releases/download/v0.1.0/millennium-windows-x64.zip">Windows (64-bit)</a>
+          <a class="button primary" href="https://github.com/rsantacroce/millennium/releases/download/v0.1.0/millennium-macos-arm64.tar.gz">Mac (Apple Silicon)</a>
+          <a class="button primary" href="https://github.com/rsantacroce/millennium/releases/download/v0.1.0/millennium-macos-x64.tar.gz">Mac (Intel)</a>
+          <a class="button primary" href="https://github.com/rsantacroce/millennium/releases/download/v0.1.0/millennium-linux-x64.tar.gz">Linux (64-bit)</a>
+        </div>
+        <p><strong>Expect a security warning.</strong> These are early builds and aren't signed by
+          Apple or Microsoft. To check your download first, compare it with the
+          <a href="https://github.com/rsantacroce/millennium/releases/download/v0.1.0/SHA256SUMS.txt">SHA-256 checksums</a>.</p>
+        <ul>
+          <li><strong>Windows:</strong> if SmartScreen stops it, choose <em>More info</em>, then
+            <em>Run anyway</em>.</li>
+          <li><strong>Mac:</strong> try to open it once, then go to <em>System Settings</em>,
+            <em>Privacy &amp; Security</em> and click <em>Open Anyway</em>.</li>
+          <li><strong>Linux:</strong> built on Ubuntu 22.04. You need working graphics drivers and the
+            ALSA and udev libraries, which most desktops already have.</li>
+        </ul>
+        <p>Where your saves go: <a href="manual.html#saves">the manual</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="window" aria-labelledby="play-title">
+    <div class="titlebar"><h2 id="play-title">Play it, or build it yourself</h2></div>
+    <div class="body">
+      <div class="panel">
+        <p><a href="#download">Download the game</a>, or build it from source. To build it you need <a href="https://rustup.rs">Rust</a> (stable,
           1.88 or newer). The first build takes a few minutes; after that it's quick.</p>
         <h3>Play with friends, no server needed</h3>
 <pre>git clone https://github.com/rsantacroce/millennium.git
@@ -146,9 +175,9 @@ cargo run --release -p client        # as many as you like</pre>
         <article class="card"><h3>Procedural audio</h3><p>No sound files: effects and eight music loops are synthesized at startup, from drum patterns written as strings and chords as MIDI notes.</p></article>
         <article class="card"><h3>Scales out</h3><p>Run all zones in one process, or one zone server per part of the world, linked by a hub that hands players over.</p></article>
       </div>
-      <p style="margin-bottom:0">What's next: running it for real players (backups, CI, moderation tools), more content (a
-        Y2K New Year's Eve event, more towns, group jobs), and an exploration of a peer-to-peer version
-        and blockchain-backed ownership. See the
+      <p style="margin-bottom:0">Recently added: raids, Lake Wren and the truck stop, faction storylines with choices,
+        more cars and code-breaking hacks. Still to explore: a peer-to-peer version and
+        blockchain-backed ownership. See the
         <a href="https://github.com/rsantacroce/millennium/blob/main/docs/ROADMAP.md">roadmap</a>.</p>
     </div>
   </section>

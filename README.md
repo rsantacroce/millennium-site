@@ -7,7 +7,7 @@ around 1999–2003, written in Rust with Bevy.
 
 | Page | What's on it |
 |---|---|
-| [`index.html`](index.html) | The landing page: what the game is, screenshots, how to play, the tech |
+| [`index.html`](index.html) | The landing page: what the game is, screenshots, downloads, how to play, the tech |
 | [`manual.html`](manual.html) | The player manual: installing, controls, your first day, skills, money, fighting, hacking, cars, houses, chat, hosting, troubleshooting |
 | [`assets.html`](assets.html) | Everything in the game: zones, characters, objects, items, quests, shops, recipes, rivals, hacks, factions, cars, races, music, sounds and models |
 
@@ -30,6 +30,12 @@ outside the generated tables (the music, sound and model sections are in the tem
 ## Screenshots
 
 `images/` holds screenshots from the game itself (2560x1440 captures, resized to 1600 px JPEGs).
+
+## Downloads
+
+The download links on `index.html` point to one version of the game's
+[releases](https://github.com/rsantacroce/millennium/releases). After a new release, update the
+version there (the links and the text).
 
 ## Publishing
 

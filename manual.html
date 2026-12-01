@@ -44,12 +44,25 @@
       <div class="panel">
 
 <h2 id="install">1. Installing and starting</h2>
-<p>Millennium is built from its source code. You need <a href="https://rustup.rs">Rust</a> (stable,
-  1.88 or newer) and Git. It runs on macOS, Windows and Linux.</p>
+<p><a href="index.html#download">Download the game</a> for Windows, macOS or Linux, unpack it and
+  start <code>millennium-client</code>. The download page explains the security warning you'll see.</p>
+<h3>Building from source</h3>
+<p>You need <a href="https://rustup.rs">Rust</a> (stable,
+  1.88 or newer) and Git.</p>
 <pre>git clone https://github.com/rsantacroce/millennium.git
 cd millennium
 cargo run --release -p client</pre>
 <p>The first build takes a few minutes (Bevy is big). After that, starting is quick.</p>
+<h3 id="saves">Where your saves are</h3>
+<p>Settings, known servers and worlds you host are in a <code>saves/</code> folder. If you run from
+  the source folder, it's in there. The downloaded game keeps it in:</p>
+<ul>
+  <li><strong>macOS:</strong> <code>~/Library/Application Support/Millennium</code></li>
+  <li><strong>Windows:</strong> <code>%APPDATA%\Millennium</code></li>
+  <li><strong>Linux:</strong> <code>~/.local/share/millennium</code> (or
+    <code>$XDG_DATA_HOME/millennium</code>)</li>
+</ul>
+<h3>Finding a world</h3>
 <p>To play you need a world to join. Either:</p>
 <ul>
   <li><strong>Host one yourself:</strong> click <strong>Host Game</strong> on the sign-on window. Your
@@ -179,7 +192,7 @@ cargo run --release -p client</pre>
 <tr><td><strong>Cooking</strong></td><td>Meals heal and give timed skill boosts.</td><td>Cooking with a frying pan (or your stove at home); fishing at Lake Wren.</td></tr>
 <tr><td><strong>Fitness</strong></td><td>+6 health per level, +1 damage every 3 levels.</td><td>Knocking out rivals.</td></tr>
 <tr><td><strong>Driving</strong></td><td>Your time behind the wheel.</td><td>Driving around and winning races.</td></tr>
-<tr><td><strong>Hacking</strong></td><td>Hack payphones, ATMs and terminals. Higher levels mean shorter codes, shown longer.</td><td>Successful hacks; practice on your own computer at home.</td></tr>
+<tr><td><strong>Hacking</strong></td><td>Hack payphones, ATMs and terminals. Higher levels mean more guesses.</td><td>Successful hacks; practice on your own computer at home.</td></tr>
 <tr><td><strong>Trading</strong></td><td>Shops pay 2% more per level (up to 30%); one more e-Bid auction every two levels.</td><td>Selling to shops.</td></tr>
 </tbody></table></div>
 
@@ -447,7 +460,7 @@ cargo run --release -p server</pre>
   <li><strong>"Could not listen on port 5888":</strong> another server or hosted game is already running.</li>
   <li><strong>Stuck walking somewhere?</strong> Press any movement key: WASD always wins.</li>
   <li><strong>"You need to get closer":</strong> walk right up to the person, or just click them.</li>
-  <li><strong>Start over:</strong> delete the <code>saves/</code> folder (hosted worlds, certificates,
+  <li><strong>Start over:</strong> delete the <a href="#saves"><code>saves/</code> folder</a> (hosted worlds, certificates,
     settings).</li>
 </ul>
 <p class="muted">Something missing or wrong? <a href="https://github.com/rsantacroce/millennium/issues">Open an issue</a>.</p>
